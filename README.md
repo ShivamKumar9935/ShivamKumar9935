@@ -76,13 +76,13 @@ A desktop academic management toolkit designed to bring student productivity uti
 ## 📈 GitHub Activity
 
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shivamkumar9935&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=shivamkumar9935&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-<br/>
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamkumar9935&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-<br/>
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=shivamkumar9935&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+
+[![Repositories](https://img.shields.io/badge/Explore-Repositories-7c3aed?style=for-the-badge&logo=github)](https://github.com/shivamkumar9935?tab=repositories)
+[![Activity](https://img.shields.io/badge/View-Contributions-0891b2?style=for-the-badge&logo=github)](https://github.com/shivamkumar9935#contribution-activity)
+
 </div>
+
+My live contribution calendar and activity history are available directly on my GitHub profile, below this README.
 
 ## 🎯 Currently Focused On
 
