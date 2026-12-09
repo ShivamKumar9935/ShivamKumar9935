@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 First-year undergraduate at **SRM University**<br>👯 Familiar with **Python** and **C programming**<br>🤝Currently learning **Java**<br>🌱Open to collaborating with developers and contributing to projects<br>⚡ Passionate about technology and problem-solving
+🔭 Second-year undergraduate at **SRM University**<br>👯 Familiar with **Python** and **C programming**<br>🤝Currently learning **Java**<br>🌱Open to collaborating with developers and contributing to projects<br>⚡ Passionate about technology and problem-solving
 
 
 ## 🌐 Socials:
